@@ -1,0 +1,6 @@
+[data]
+
+caption="“I hope you guys are ready for my ricochet super move!”"
+image=""
+dub_timestamps=[33.590]
+dub_characters=["Kinger"]

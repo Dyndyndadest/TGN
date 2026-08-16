@@ -1,0 +1,6 @@
+[data]
+
+caption="“Oh, here's the light.”"
+image=""
+dub_timestamps=[43.810]
+dub_characters=["Jax"]

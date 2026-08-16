@@ -1,0 +1,6 @@
+[data]
+
+caption="“Rrgh!”"
+image=""
+dub_timestamps=[28.140]
+dub_characters=["Pomni"]

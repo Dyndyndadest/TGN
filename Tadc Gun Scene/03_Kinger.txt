@@ -1,0 +1,6 @@
+[data]
+
+caption="“AA!”"
+image=""
+dub_timestamps=[21.425]
+dub_characters=["Kinger"]

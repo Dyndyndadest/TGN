@@ -1,0 +1,6 @@
+[data]
+
+caption="“There he is!”"
+image=""
+dub_timestamps=[20.310]
+dub_characters=["Pomni"]
